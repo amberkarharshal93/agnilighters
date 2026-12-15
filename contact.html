@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact AgniLighters | Order help and enquiries</title>
+  <meta name="description" content="Contact AgniLighters on WhatsApp or email with questions about custom lighter designs, personalisation, orders, and delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact AgniLighters">
+  <meta property="og:description" content="Questions about a design or order? Get in touch with AgniLighters.">
+  <meta property="og:image" content="images/og-cover.svg">
+  <meta property="og:image:alt" content="AgniLighters custom lighter collection in warm cream and brown tones">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="container page-hero"><p class="eyebrow">We’re listening</p><h1 class="display">Say <em>hello.</em></h1><p>Need help with a design, a personalisation idea, or an order? Reach out and we’ll take it from there.</p></section>
+    <section class="container contact-layout">
+      <div class="contact-info">
+        <article class="contact-card"><h2>WhatsApp</h2><p>For quick questions and order updates.</p><p style="margin-top:8px"><a data-whatsapp-link href="https://wa.me/" target="_blank" rel="noopener">Start a chat ↗</a></p></article>
+        <article class="contact-card"><h2>Email</h2><p>For custom ideas and anything that needs a little more detail.</p><p style="margin-top:8px"><a data-email-link href="mailto:your-email@example.com">your-email@example.com</a></p></article>
+        <article class="contact-card"><h2>Before you order</h2><p>We’ll confirm availability, delivery details, and final charges with you before payment.</p></article>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <h2>Send us a note</h2><p>Your email app will open with your message ready to send.</p>
+        <div class="form-grid form-grid--two">
+          <div class="form-field"><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
+          <div class="form-field"><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com"></div>
+        </div>
+        <div class="form-field form-field--spaced"><label for="contact-message">How can we help?</label><textarea id="contact-message" name="message" required maxlength="800" placeholder="Tell us a little about it..."></textarea></div>
+        <button class="button" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+        <p class="form-message" data-contact-message aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer data-site-footer class="site-footer"></footer>
+</body>
+</html>
