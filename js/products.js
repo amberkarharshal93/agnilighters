@@ -1,59 +1,47 @@
-/* Edit this array to add or change the products shown across the store. */
+/*
+  Agni Lighters product catalogue.
+  Change a product's name, price, category, description, or image here.
+  Set video to a file path in videos/; leave it empty when a product has no video.
+*/
 window.PRODUCTS = [
-  {
-    id: "1", name: "The Ember No. 01", price: 749, compareAt: 899,
-    category: "Quiet classics", badge: "Bestseller", image: "images/ember-01.svg",
-    short: "A warm little spark for every day.",
-    description: "A smooth, pocket-sized lighter with a warm brushed finish. Add a short name or date to make it yours.",
-    engraving: true, pattern: "Fine brushed finish"
-  },
-  {
-    id: "2", name: "Monsoon Blue", price: 799, compareAt: null,
-    category: "Colour stories", badge: "New", image: "images/monsoon-blue.svg",
-    short: "Deep blue, made for keeps.",
-    description: "A deep blue finish with a clean silhouette. Made for a thoughtful gift or a well-loved collection.",
-    engraving: true, pattern: "Enamel-look colour"
-  },
-  {
-    id: "3", name: "Sunroom Gold", price: 699, compareAt: null,
-    category: "Quiet classics", badge: "Gift pick", image: "images/sunroom-gold.svg",
-    short: "A bright detail with a soft glow.",
-    description: "A golden little keepsake with a playful sunburst detail. Personalise it with a name, initials, or date.",
-    engraving: true, pattern: "Sunburst motif"
-  },
-  {
-    id: "4", name: "Midnight Check", price: 849, compareAt: null,
-    category: "Colour stories", badge: "Small batch", image: "images/midnight-check.svg",
-    short: "A classic pattern with a twist.",
-    description: "A dark, graphic checker pattern gives this compact lighter a little extra character without shouting.",
-    engraving: true, pattern: "Hand-drawn checker"
-  },
-  {
-    id: "5", name: "Wildflower Note", price: 899, compareAt: null,
-    category: "Artful details", badge: "Made personal", image: "images/wildflower-note.svg",
-    short: "A tiny bloom, wherever you go.",
-    description: "A delicate botanical illustration on a warm cream base, made for people who notice the little things.",
-    engraving: true, pattern: "Botanical illustration"
-  },
-  {
-    id: "6", name: "Cocoa Club", price: 749, compareAt: null,
-    category: "Quiet classics", badge: "Easy favourite", image: "images/cocoa-club.svg",
-    short: "Rich cocoa tones and a tactile feel.",
-    description: "A deep cocoa finish with a subtle stamped mark. A calm, understated choice for daily carry.",
-    engraving: true, pattern: "Soft-touch finish"
-  },
-  {
-    id: "7", name: "Little Lucky", price: 649, compareAt: null,
-    category: "Artful details", badge: "Under ₹700", image: "images/little-lucky.svg",
-    short: "A cheerful charm in your pocket.",
-    description: "A small, cheerful design with a lucky star. A fun pick for birthdays, thank-yous, and just-because gifts.",
-    engraving: true, pattern: "Lucky star detail"
-  },
-  {
-    id: "8", name: "After Hours", price: 999, compareAt: null,
-    category: "Artful details", badge: "Collector pick", image: "images/after-hours.svg",
-    short: "A little drama after dark.",
-    description: "A dark plum finish with gold-toned celestial details. Made to sit proudly in a personal collection.",
-    engraving: true, pattern: "Celestial detail"
-  }
+  { id: "1", name: "Obsidian One", price: 500, category: "Signature", badge: "First edition", image: "images/lighter-01.svg", video: "videos/obsidian-one.mp4", short: "A quiet black finish with a single gold line.", description: "An understated design with a deep charcoal look and a fine gold detail. Add a short engraving to make it personal.", detail: "Single-line gold motif", personalise: true },
+  { id: "2", name: "Quiet Gold", price: 500, category: "Signature", badge: "Easy favourite", image: "images/lighter-02.svg", video: "videos/quiet-gold.mp4", short: "A little shine, kept beautifully simple.", description: "A clean, polished look with a warm gold accent. A personal accessory for everyday carry or a thoughtful gift.", detail: "Minimal gold accent", personalise: true },
+  { id: "3", name: "Meridian", price: 500, category: "Signature", badge: "Classic", image: "images/lighter-03.svg", video: "videos/meridian.mp4", short: "A fine line that finds its own way.", description: "A modern geometric design with a restrained gold line. Add initials or a short date at checkout.", detail: "Geometric line art", personalise: true },
+  { id: "4", name: "Classic No. 4", price: 500, category: "Signature", badge: "Under ₹500", image: "images/lighter-04.svg", video: "videos/classic-no-4.mp4", short: "A timeless silhouette with a golden mark.", description: "A polished, simple design made for people who like their everyday accessories considered and uncomplicated.", detail: "Classic gold mark", personalise: true },
+  { id: "5", name: "Deccan Etch", price: 800, category: "Engraved", badge: "Artisan detail", image: "images/lighter-05.svg", video: "videos/deccan-etch.mp4", short: "Fine ornamental lines with a modern edge.", description: "An ornamental pattern inspired by Indian decorative forms, drawn in a modern and understated way.", detail: "Ornamental line pattern", personalise: true },
+  { id: "6", name: "Lotus Line", price: 800, category: "Engraved", badge: "Gift pick", image: "images/lighter-06.svg", video: "videos/lotus-line.mp4", short: "A small floral detail, drawn in gold.", description: "A simple lotus-inspired motif pairs a dark finish with a warm gold outline. Add a name or a few words.", detail: "Lotus-inspired motif", personalise: true },
+  { id: "7", name: "Saffron Grid", price: 800, category: "Colour stories", badge: "Graphic", image: "images/lighter-07.svg", video: "videos/saffron-grid.mp4", short: "A neat grid with a bright point of colour.", description: "A graphic grid pattern with a small saffron-coloured accent, designed to stand out without feeling loud.", detail: "Grid pattern with saffron accent", personalise: true },
+  { id: "8", name: "The Monogram", price: 800, category: "Personalised", badge: "Make it yours", image: "images/lighter-08.svg", video: "videos/the-monogram.mp4", short: "A special place for your initials.", description: "A classic dark design with a framed centre for initials. Add up to three letters with your order request.", detail: "Framed initials area", personalise: true },
+  { id: "9", name: "Night Bloom", price: 1000, category: "Art series", badge: "New", image: "images/lighter-09.svg", video: "videos/night-bloom.mp4", short: "A golden bloom set against midnight.", description: "A floral line illustration on a dark background, made for an expressive accessory or a memorable gift.", detail: "Floral line illustration", personalise: true },
+  { id: "10", name: "Solstice", price: 1000, category: "Art series", badge: "Small batch", image: "images/lighter-10.svg", video: "videos/solstice.mp4", short: "A sunburst with a little room to breathe.", description: "A sun-inspired design with fine rays and a soft metallic palette. Personalise it with a short note.", detail: "Sunburst line art", personalise: true },
+  { id: "11", name: "Celestial 09", price: 1000, category: "Art series", badge: "Collector pick", image: "images/lighter-11.svg", video: "videos/celestial-09.mp4", short: "A tiny constellation for your pocket.", description: "A quiet celestial pattern for collectors and anyone drawn to the night sky. Add a short personal detail.", detail: "Celestial pattern", personalise: true },
+  { id: "12", name: "Panthera", price: 1000, category: "Art series", badge: "Bold detail", image: "images/lighter-12.svg", video: "videos/panthera.mp4", short: "A sleek patterned design with a golden glint.", description: "A graphic, animal-inspired pattern in dark tones. Made for people who prefer their accessories with character.", detail: "Graphic patterned detail", personalise: true },
+  { id: "13", name: "Heirloom I", price: 1200, category: "Collector", badge: "Collector series", image: "images/lighter-13.svg", video: "videos/heirloom-i.mp4", short: "A keepsake look, finished with a crest.", description: "A considered collector design with a framed crest and warm metallic details. Add a name or date with your order.", detail: "Framed crest artwork", personalise: true },
+  { id: "14", name: "Golden Hour", price: 1200, category: "Collector", badge: "Gift edit", image: "images/lighter-14.svg", video: "videos/golden-hour.mp4", short: "Warm gold tones for a special occasion.", description: "A rich gold-on-charcoal composition designed to feel special on a shelf or in a gift box.", detail: "Layered gold line work", personalise: true },
+  { id: "15", name: "Maharaja Crest", price: 1200, category: "Collector", badge: "Signature art", image: "images/lighter-15.svg", video: "videos/maharaja-crest.mp4", short: "An ornate crest with a contemporary finish.", description: "A regal, decorative crest reinterpreted with clean lines and a deep, dark palette.", detail: "Ornamental crest illustration", personalise: true },
+  { id: "16", name: "Aster Collector", price: 1200, category: "Collector", badge: "Limited design", image: "images/lighter-16.svg", video: "videos/aster-collector.mp4", short: "A star-flower motif for the detail lover.", description: "An intricate aster-inspired design, surrounded by a fine gold frame and subtle pattern work.", detail: "Aster motif with border", personalise: true },
+  { id: "17", name: "Amber Arc", price: 500, category: "Signature", badge: "New design", image: "images/lighter-17.svg", video: "videos/amber-arc.mp4", short: "A warm, curved accent on a dark finish.", description: "A simple gold arc gives this charcoal design a quiet point of character. Add a short personal note to make it yours.", detail: "Gold arc detail", personalise: true },
+  { id: "18", name: "Emberline", price: 500, category: "Signature", badge: "New design", image: "images/lighter-18.svg", video: "videos/emberline.mp4", short: "A fine flowing line with a warm finish.", description: "A clean dark silhouette paired with a subtle flowing motif, designed for everyday carry or a thoughtful gift.", detail: "Flowing line motif", personalise: true },
+  { id: "19", name: "Atlas Black", price: 500, category: "Signature", badge: "Geometric", image: "images/lighter-19.svg", video: "videos/atlas-black.mp4", short: "A compass-inspired mark in warm gold.", description: "A restrained compass detail adds direction and character to a classic dark finish. Add initials or a short date.", detail: "Compass-inspired mark", personalise: true },
+  { id: "20", name: "Midnight Orbit", price: 500, category: "Signature", badge: "Easy favourite", image: "images/lighter-20.svg", video: "videos/midnight-orbit.mp4", short: "Orbiting rings for a little night-sky charm.", description: "A compact orbital pattern brings a celestial feel to this polished dark design. A considered gift for a collector.", detail: "Orbital ring pattern", personalise: true },
+  { id: "21", name: "Sable Crest", price: 500, category: "Signature", badge: "Classic", image: "images/lighter-21.svg", video: "videos/sable-crest.mp4", short: "A small crest framed by a fine gold line.", description: "An understated crest motif gives this dark lighter a keepsake feel without losing its clean, modern finish.", detail: "Framed crest motif", personalise: true },
+  { id: "22", name: "Halo Cut", price: 500, category: "Signature", badge: "New design", image: "images/lighter-22.svg", video: "videos/halo-cut.mp4", short: "A ring of light in a minimal gold detail.", description: "A fine halo motif sits at the centre of a deep charcoal finish, made for people who appreciate simple detail.", detail: "Halo ring motif", personalise: true },
+  { id: "23", name: "Deccan Maze", price: 800, category: "Engraved", badge: "Artisan detail", image: "images/lighter-23.svg", video: "videos/deccan-maze.mp4", short: "Layered lines with a measured rhythm.", description: "A maze-like geometric design brings a crafted feel to a dark finish, inspired by the rhythm of Indian patterns.", detail: "Layered geometric engraving", personalise: true },
+  { id: "24", name: "Gilded Lattice", price: 800, category: "Engraved", badge: "Graphic", image: "images/lighter-24.svg", video: "videos/gilded-lattice.mp4", short: "A fine diamond lattice in warm gold.", description: "A repeating lattice pattern gives this dark design a little texture and a polished gift-ready look.", detail: "Diamond lattice pattern", personalise: true },
+  { id: "25", name: "Lotus Ember", price: 800, category: "Engraved", badge: "Gift pick", image: "images/lighter-25.svg", video: "videos/lotus-ember.mp4", short: "A floral mark with a quiet glow.", description: "A compact floral motif pairs warm metallic lines with a dark case for an expressive everyday accessory.", detail: "Floral line motif", personalise: true },
+  { id: "26", name: "Saffron Seal", price: 800, category: "Engraved", badge: "Colour detail", image: "images/lighter-26.svg", video: "videos/saffron-seal.mp4", short: "A golden seal with a small saffron accent.", description: "A framed emblem and a restrained touch of saffron bring colour to this charcoal design.", detail: "Framed emblem with saffron accent", personalise: true },
+  { id: "27", name: "Opal Trace", price: 800, category: "Engraved", badge: "Modern", image: "images/lighter-27.svg", video: "videos/opal-trace.mp4", short: "Overlapping curves in a refined finish.", description: "Softly intersecting rings create a modern engraved look against a deep, polished background.", detail: "Interlocking ring pattern", personalise: true },
+  { id: "28", name: "Imperial Script", price: 800, category: "Personalised", badge: "Make it yours", image: "images/lighter-28.svg", video: "videos/imperial-script.mp4", short: "A letterform at the heart of the design.", description: "A framed initial gives this classic dark design a personal centre. Add up to three letters with your order request.", detail: "Monogram letterform", personalise: true },
+  { id: "29", name: "Solar Crown", price: 1000, category: "Art series", badge: "Collector pick", image: "images/lighter-29.svg", video: "videos/solar-crown.mp4", short: "A sunburst framed by a fine crown of lines.", description: "Radiating lines and a small central emblem give this art-series design a confident, warm-gold finish.", detail: "Radiating sun motif", personalise: true },
+  { id: "30", name: "Moonlit Brass", price: 1000, category: "Art series", badge: "Small batch", image: "images/lighter-30.svg", video: "videos/moonlit-brass.mp4", short: "A crescent detail against a dark night sky.", description: "A crescent and fine celestial marks make this design a quiet choice for collectors and night-sky fans.", detail: "Crescent and star motif", personalise: true },
+  { id: "31", name: "Phoenix Rise", price: 1000, category: "Art series", badge: "Bold detail", image: "images/lighter-31.svg", video: "videos/phoenix-rise.mp4", short: "Sweeping lines with a sense of lift.", description: "A pair of rising, wing-like lines gives this dark art-series design a sense of movement and character.", detail: "Wing-inspired line art", personalise: true },
+  { id: "32", name: "Astral Path", price: 1000, category: "Art series", badge: "New design", image: "images/lighter-32.svg", video: "videos/astral-path.mp4", short: "A small constellation traced in gold.", description: "Connected points and fine lines create a celestial pattern on a deep charcoal finish.", detail: "Constellation line art", personalise: true },
+  { id: "33", name: "Monsoon Bloom", price: 1000, category: "Art series", badge: "Gift pick", image: "images/lighter-33.svg", video: "videos/monsoon-bloom.mp4", short: "A floral pattern with a little movement.", description: "A soft botanical motif brings a considered, expressive touch to this dark-and-gold design.", detail: "Botanical pattern", personalise: true },
+  { id: "34", name: "Cobra Coil", price: 1000, category: "Art series", badge: "Graphic", image: "images/lighter-34.svg", video: "videos/cobra-coil.mp4", short: "A bold spiral drawn with a fine golden line.", description: "A single coiling line creates a striking graphic detail for a collector or a distinctive gift.", detail: "Coiling line motif", personalise: true },
+  { id: "35", name: "Royal Ember", price: 1200, category: "Collector", badge: "Collector series", image: "images/lighter-35.svg", video: "videos/royal-ember.mp4", short: "A crown-like mark with a rich gold finish.", description: "A decorative crown motif and dark polished palette give this collector design a special-occasion feel.", detail: "Crown-inspired emblem", personalise: true },
+  { id: "36", name: "Nizam Relic", price: 1200, category: "Collector", badge: "Artisan detail", image: "images/lighter-36.svg", video: "videos/nizam-relic.mp4", short: "An ornamental frame for a keepsake design.", description: "A framed ornamental detail brings a sense of heirloom character to this dark collector piece.", detail: "Ornamental frame", personalise: true },
+  { id: "37", name: "Monarch Atlas", price: 1200, category: "Collector", badge: "Signature art", image: "images/lighter-37.svg", video: "videos/monarch-atlas.mp4", short: "A compass mark with a collector's finish.", description: "A fine compass-inspired emblem sits within a gold frame on a deep, polished background.", detail: "Framed compass emblem", personalise: true },
+  { id: "38", name: "Nocturne Crest", price: 1200, category: "Collector", badge: "Limited design", image: "images/lighter-38.svg", video: "videos/nocturne-crest.mp4", short: "A crescent held inside a classic crest.", description: "A crescent detail meets a formal frame for a dark, celestial collector design.", detail: "Crescent crest", personalise: true },
+  { id: "39", name: "Temple Gold", price: 1200, category: "Collector", badge: "Gift edit", image: "images/lighter-39.svg", video: "videos/temple-gold.mp4", short: "An arch motif with a warm metallic glow.", description: "A graceful arch and fine linework give this collector design an architectural feel.", detail: "Architectural arch motif", personalise: true },
+  { id: "40", name: "Agni Reserve", price: 1200, category: "Collector", badge: "Agni edition", image: "images/lighter-40.svg", video: "videos/agni-reserve.mp4", short: "A signature monogram on a refined dark finish.", description: "A bold, interlaced monogram marks this final sample in the Agni collection, designed for a memorable gift or display.", detail: "Interlaced monogram", personalise: true }
 ];

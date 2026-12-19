@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="960" viewBox="0 0 800 960" role="img" aria-label="Illustrated placeholder for the Atlas Black Agni lighter">
+  <title>Atlas Black — Agni Lighters sample artwork</title>
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c0c0b"/><stop offset=".55" stop-color="#211c13"/><stop offset="1" stop-color="#0c0c0b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c7a35d" stop-opacity=".22"/><stop offset="1" stop-color="#c7a35d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0d895"/><stop offset=".23" stop-color="#a77e39"/><stop offset=".49" stop-color="#e6ca80"/><stop offset=".73" stop-color="#926b2e"/><stop offset="1" stop-color="#e2c27e"/></linearGradient>
+    <linearGradient id="case" x1="0" x2="1"><stop stop-color="#302a20"/><stop offset=".22" stop-color="#11110f"/><stop offset=".72" stop-color="#1c1913"/><stop offset="1" stop-color="#080807"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-35%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dy="22"/><feComponentTransfer><feFuncA type="linear" slope=".52"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="960" fill="url(#back)"/><circle cx="400" cy="420" r="370" fill="url(#halo)"/>
+  <path d="M0 730c180-74 310-37 438 1s247 29 362-20v249H0Z" fill="#d4b66c" opacity=".045"/>
+  <path d="M40 64h76M40 64v76M760 64h-76M760 64v76M40 896h76M40 896v-76M760 896h-76M760 896v-76" fill="none" stroke="#c7a35d" stroke-opacity=".45" stroke-width="2"/>
+  <ellipse cx="400" cy="741" rx="159" ry="31" fill="#000" opacity=".65"/>
+  <g filter="url(#shadow)" transform="rotate(-6 400 470)">
+    <rect x="315" y="262" width="170" height="438" rx="24" fill="url(#case)" stroke="url(#metal)" stroke-width="3"/>
+    <path d="M333 291q0-12 13-12h10v365h-10q-13 0-13-12Z" fill="#fff" opacity=".055"/>
+    <rect x="323" y="216" width="154" height="77" rx="12" fill="#171511" stroke="url(#metal)" stroke-width="3"/>
+    <path d="M350 216v-21h100v21M357 195h86v-27h-86z" fill="#8c7a58" stroke="#d9bc72" stroke-width="3"/>
+    <path d="M370 168v-11h60v11" fill="#9e895c"/>
+    <circle cx="477" cy="233" r="8" fill="url(#metal)"/><circle cx="477" cy="258" r="7" fill="#675537" stroke="#d6b568" stroke-width="2"/>
+    <rect x="340" y="320" width="120" height="248" rx="8" fill="none" stroke="#b89149" stroke-opacity=".86" stroke-width="2"/>
+    <g fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M400 386 416 438 470 438 426 469 443 522 400 490 357 522 374 469 330 438 384 438Z"/><circle cx="400" cy="455" r="74"/></g>
+    <path d="M351 591h98" stroke="#c7a35d" stroke-opacity=".55"/>
+    <text x="400" y="615" text-anchor="middle" fill="#e2c27e" font-family="Georgia,serif" font-size="12" letter-spacing="4">AGNI</text>
+    <text x="400" y="652" text-anchor="middle" fill="#b89a5d" font-family="Georgia,serif" font-size="15" letter-spacing="3">19</text>
+    <path d="M335 679h130" stroke="#050504" stroke-opacity=".8" stroke-width="3"/>
+  </g>
+  <text x="55" y="842" fill="#e2c27e" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">ATLAS BLACK</text>
+  <text x="55" y="870" fill="#a89b84" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">ILLUSTRATED SAMPLE / REPLACE WITH PRODUCT PHOTO</text>
+  <text x="745" y="842" text-anchor="end" fill="#e2c27e" font-family="Georgia,serif" font-size="18">19</text>
+</svg>

@@ -1,43 +1,47 @@
-﻿# AgniLighters Project Brief
+# Agni Lighters — Project Brief
 
 ## Products and customers
-- Product: Custom lighters
-- Target customers: A mix of people buying for personal use, gifts, and collecting
+- Products: Lighters
+- Target customers: Collectors, people buying a personal accessory, and gift buyers
 
 ## Store identity
-- Store name: AgniLighters
-- Personality: Premium and playful
+- Store name: Agni Lighters
+- Personality: Premium and polished
 
 ## Launch range
-- Planned launch catalog: 6–15 designs
-- Expected price range for most lighters: ₹500–₹1,000
+- Original planned launch catalog: 16–30 designs
+- Current website draft: 40 sample designs, expanded per the latest instruction to pair all 40 supplied videos; final product names and launch selection still need approval
+- Planned price points: ₹500, ₹800, ₹1,000, and ₹1,200
+- Overall price range: ₹500–₹1,200
 
 ## Pages
 - Home
 - Shop
-- Product pages
+- Product details
 - Cart
 - Checkout
+- About
+- Contact
+
+## Helpful features
+- FAQs
+- Reviews
+- Offers
+- Shipping information
 
 ## Visual direction
-- Colours: Cream and dark brown
-- Text style: Elegant
+- Colours: Dark colours and gold
+- Font style: Not specified yet
+- Example websites: Not specified yet
 
-## Product images
-- No product photos are ready yet
-- Use temporary sample images for now
+## Media
+- Product videos are available
+- Product photo availability: Not confirmed
 
-## Payments
-- Online payments, including UPI and cards
-- Cash on delivery
-
-## Customer contact
-- WhatsApp
-- Email
+## Payments and customer contact
+- Initial setup: Payment link and WhatsApp
+- Later setup: UPI and cash on delivery, plus WhatsApp and email
 
 ## Domain
-- The owner already has a domain
-- Exact domain address: To be provided
-
-## Additional features
-- No additional features selected so far
+- A domain is already owned
+- Exact domain address: Not provided yet
