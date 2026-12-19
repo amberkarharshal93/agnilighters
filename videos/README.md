@@ -2,7 +2,7 @@
 
 All 40 WhatsApp clips are named and connected to the sample catalog in archive order.
 
-The sample names below are placeholders because the original clips did not identify products. Update `js/products.js` if a clip belongs with a different design.
+The sample names below are placeholders because the original clips did not identify products. Update `js/products.js` if a clip belongs with a different design. Each clip's product photo is saved as `images/product-NN.jpg`, using the same product number.
 
 - 1. **Obsidian One** — `videos/obsidian-one.mp4`
 - 2. **Quiet Gold** — `videos/quiet-gold.mp4`

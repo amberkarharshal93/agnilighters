@@ -5,13 +5,13 @@ Agni Lighters is a static storefront for premium lighter designs with a dark-and
 ## Pages and features
 
 - Home, shop, product, cart, checkout, about, and contact pages
-- Forty editable sample designs at ₹500, ₹800, ₹1,000, and ₹1,200, each paired with a product video
+- Forty editable sample designs at ₹500, ₹800, ₹1,000, and ₹1,200, each paired with a product video and a still photo captured from it
 - Search and category filters on the shop page
 - A cart saved in the browser with `localStorage`
 - Product personalisation notes included with the WhatsApp order request
 - Checkout with payment-link and UPI placeholders; cash on delivery is marked as a later feature
 - FAQs, shipping information, offers contact, and an honest review placeholder
-- Dark-and-gold SVG art placeholders in `images/`
+- Extracted product photos, dark-and-gold SVG placeholder artwork, and payment placeholders in `images/`
 
 ## Preview
 
@@ -21,7 +21,7 @@ Open `index.html` in a browser. Use the navigation to open the other pages. Prod
 
 1. In `js/main.js`, add the WhatsApp number with country code and digits only, the customer-support email, the payment-link URL, and the real UPI ID.
 2. Replace `images/upi-qr-placeholder.svg` with the store's real payment QR image.
-3. Replace the SVG illustrations in `images/` with approved product photos when ready.
+3. The product photos are representative stills extracted from the supplied videos. Confirm the provisional product names and video order, then replace any mismatched stills with approved product photos.
 4. The supplied 40 product videos are in `videos/` and connected to sample products in archive order. Confirm or change the product-to-video matches in `js/products.js` before launch.
 5. Add the exact domain to the social-sharing image URLs in each page's `<head>` if your host needs absolute Open Graph image URLs.
 

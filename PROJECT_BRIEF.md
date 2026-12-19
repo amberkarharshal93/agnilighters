@@ -37,6 +37,7 @@
 ## Media
 - Product videos are available
 - Product photo availability: Not confirmed
+- Website sample listings now use one still frame from each supplied video as the product photo
 
 ## Payments and customer contact
 - Initial setup: Payment link and WhatsApp

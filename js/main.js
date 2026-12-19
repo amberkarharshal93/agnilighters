@@ -145,7 +145,7 @@ window.STORE_CONFIG = {
   function productCard(product) {
     return `<article class="product-card">
       <a class="product-card__image" href="product.html?id=${encodeURIComponent(product.id)}" aria-label="View ${safeText(product.name)}">
-        <img src="${safeText(product.image)}" alt="Illustrated placeholder for ${safeText(product.name)} lighter" loading="lazy">
+        <img src="${safeText(product.image)}" alt="Product photo from the supplied video for the ${safeText(product.name)} lighter" loading="lazy">
         ${product.badge ? `<span class="product-badge">${safeText(product.badge)}</span>` : ""}
       </a>
       <div class="product-card__details">
@@ -216,7 +216,7 @@ window.STORE_CONFIG = {
     // (the still image shown before playback), and a fallback when no video exists.
     const media = product.video
       ? `<video class="product-detail-video" controls playsinline preload="metadata" poster="${safeText(product.image)}" aria-label="Product video for ${safeText(product.name)}"><source src="${safeText(product.video)}" type="video/mp4">Your browser does not support this video.</video>`
-      : `<img class="product-detail-image" src="${safeText(product.image)}" alt="Illustrated placeholder for ${safeText(product.name)} lighter">`;
+      : `<img class="product-detail-image" src="${safeText(product.image)}" alt="Product photo of the ${safeText(product.name)} lighter">`;
     target.innerHTML = `<div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="shop.html">Shop</a><span>/</span><span>${safeText(product.name)}</span></nav>
       <div class="product-detail-grid">
@@ -249,7 +249,7 @@ window.STORE_CONFIG = {
       const product = products.find((item) => item.id === line.id);
       if (!product) return "";
       return `<article class="cart-row">
-        <a href="product.html?id=${encodeURIComponent(product.id)}"><img src="${safeText(product.image)}" alt="Illustrated placeholder for ${safeText(product.name)} lighter"></a>
+        <a href="product.html?id=${encodeURIComponent(product.id)}"><img src="${safeText(product.image)}" alt="Product photo from the supplied video for the ${safeText(product.name)} lighter"></a>
         <div class="cart-row-copy"><h2><a href="product.html?id=${encodeURIComponent(product.id)}">${safeText(product.name)}</a></h2>${line.personalisation ? `<p class="cart-personalisation">Note: ${safeText(line.personalisation)}</p>` : ""}<p class="cart-row-price">${money(product.price * line.quantity)}</p>
           <div class="cart-controls"><div class="quantity-control" aria-label="Quantity for ${safeText(product.name)}"><button type="button" data-cart-action="decrease" data-cart-index="${index}" aria-label="Decrease quantity">−</button><span>${line.quantity}</span><button type="button" data-cart-action="increase" data-cart-index="${index}" aria-label="Increase quantity">+</button></div><button type="button" class="remove-item" data-cart-action="remove" data-cart-index="${index}">Remove</button></div>
         </div>
@@ -266,7 +266,7 @@ window.STORE_CONFIG = {
     const total = subtotal(cart);
     itemsTarget.innerHTML = cart.length ? cart.map((line) => {
       const product = products.find((item) => item.id === line.id);
-      return product ? `<div class="checkout-item"><img src="${safeText(product.image)}" alt="Illustrated placeholder for ${safeText(product.name)} lighter"><div><strong>${safeText(product.name)}</strong><small>Qty ${line.quantity}${line.personalisation ? ` · ${safeText(line.personalisation)}` : ""}</small></div><span>${money(product.price * line.quantity)}</span></div>` : "";
+      return product ? `<div class="checkout-item"><img src="${safeText(product.image)}" alt="Product photo from the supplied video for the ${safeText(product.name)} lighter"><div><strong>${safeText(product.name)}</strong><small>Qty ${line.quantity}${line.personalisation ? ` · ${safeText(line.personalisation)}` : ""}</small></div><span>${money(product.price * line.quantity)}</span></div>` : "";
     }).join("") : '<p class="muted">Your bag is empty. Add a design before checkout.</p><a class="text-link" href="shop.html">Browse the collection →</a>';
     document.querySelectorAll("[data-checkout-total]").forEach((node) => { node.textContent = money(total); });
     document.querySelectorAll("[data-upi-id]").forEach((node) => { node.textContent = config.upiId; });
