@@ -1,3 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="UPI QR placeholder, not scannable">
-  <rect width="240" height="240" fill="#11100e"/><rect x="10" y="10" width="220" height="220" fill="#1a1712" stroke="#c7a35d" stroke-width="2" stroke-dasharray="7 5"/><circle cx="120" cy="92" r="35" fill="none" stroke="#e2c27e" stroke-width="3"/><path d="M120 66v52m-26-26h52" stroke="#e2c27e" stroke-width="3"/><text x="120" y="165" text-anchor="middle" fill="#f3efe6" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">ADD REAL QR</text><text x="120" y="187" text-anchor="middle" fill="#b6ad9c" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">NOT SCANNABLE</text>
-</svg>

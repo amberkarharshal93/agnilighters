@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Agni Lighters A monogram">
+  <rect width="64" height="64" rx="4" fill="#0d0d0c"/>
+  <rect x="5" y="5" width="54" height="54" rx="2" fill="none" stroke="#c7a35d" stroke-width="2"/>
+  <path d="M15 48 28.7 15h6.6L49 48h-7.1l-3.3-8.6H25.1L21.8 48H15Zm12.3-14h9l-4.5-11.7L27.3 34Z" fill="#e2c27e"/>
+</svg>

@@ -3,14 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Checkout and payment | Agni Lighters</title>
-  <meta name="description" content="Share your delivery details with Agni Lighters and confirm your lighter order through WhatsApp. Payment links are shared after order confirmation.">
+  <title>Send an order enquiry on WhatsApp | Agni Lighters</title>
+  <meta name="description" content="Share your contact and delivery details with Agni Lighters and send a product enquiry through WhatsApp. All prices are on request.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://amberkarharshal93.github.io/agnilighters/checkout.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Checkout and payment | Agni Lighters">
-  <meta property="og:description" content="Send your Agni Lighters order request through WhatsApp and confirm payment and delivery details.">
-  <meta property="og:image" content="images/og-cover.svg">
-  <meta property="og:image:alt" content="Agni Lighters collection in black and gold">
+  <meta property="og:url" content="https://amberkarharshal93.github.io/agnilighters/checkout.html">
+  <meta property="og:title" content="Send an order enquiry on WhatsApp | Agni Lighters">
+  <meta property="og:description" content="Send your product selection and delivery details to Agni Lighters through WhatsApp.">
+  <meta property="og:image" content="https://amberkarharshal93.github.io/agnilighters/images/og-cover.svg">
+  <meta property="og:image:alt" content="Agni Lighters wordmark in a black and gold palette">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0d0d0c">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,25 +26,22 @@
 <body>
   <div data-site-header></div>
   <main>
-    <section class="container page-hero"><p class="eyebrow">Order request</p><h1 class="display">A few details.<br><em>Then hello.</em></h1><p>We’ll send your order to WhatsApp so we can confirm availability, the payment link, and delivery charges before you pay.</p></section>
+    <section class="container page-hero"><p class="eyebrow">Product enquiry</p><h1 class="display">A few details.<br><em>Then hello.</em></h1><p>Your selection and contact details will be placed in a WhatsApp message for you to review and send.</p></section>
     <section class="container checkout-layout">
-      <div class="form-card"><h2>Delivery details</h2><p>We’ll include these details in your WhatsApp order request.</p>
+      <div class="form-card"><h2>Your details</h2><p>We use these details only to prepare the message you send to Agni Lighters.</p>
         <form id="order-form">
-          <div class="form-grid form-grid--two"><div class="form-field"><label for="customer-name">Full name</label><input id="customer-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div><div class="form-field"><label for="customer-phone">Phone number</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+() -]{10,16}" required placeholder="10-digit mobile number" title="Enter 10 to 16 digits, spaces, or + signs"></div></div>
-          <div class="form-field form-spaced"><label for="customer-address">Full delivery address</label><textarea id="customer-address" name="address" autocomplete="street-address" required maxlength="400" placeholder="House or flat, street, area, city, state, PIN code"></textarea></div>
-          <div class="form-field form-spaced"><label for="customer-notes">Order note <span class="muted">(optional)</span></label><input id="customer-notes" name="notes" maxlength="180" placeholder="Anything else we should know?"></div>
-          <fieldset class="payment-choices"><legend>Preferred payment method</legend>
-            <label class="payment-choice"><input type="radio" name="payment" value="link" checked><span><strong>Payment link through WhatsApp</strong><small>We’ll confirm your order and send payment details in the chat.</small></span></label>
-            <label class="payment-choice"><input type="radio" name="payment" value="upi"><span><strong>UPI</strong><small>UPI details are shown below and will be confirmed before payment.</small></span></label>
-            <label class="payment-choice payment-choice--disabled"><input type="radio" name="payment" value="cod" disabled><span><strong>Cash on delivery — planned for later</strong><small>This option is not available at launch.</small></span></label>
-          </fieldset>
-          <div class="payment-panel" data-payment-panel="link"><h3>Payment link</h3><p data-payment-link-note hidden>Add your payment-link URL in <code>js/main.js</code> before publishing. You can also send the link manually after confirming an order.</p><a class="payment-link" data-payment-link href="#" target="_blank" rel="noopener" hidden>Open payment link ↗</a><p>Payment is not taken on this page. We’ll confirm the final amount and share the payment link through WhatsApp.</p></div>
-          <div class="payment-panel" data-payment-panel="upi" hidden><div class="upi-content"><img src="images/upi-qr-placeholder.svg" alt="UPI payment QR placeholder; replace with the store’s real payment QR before publishing"><div><h3>UPI details</h3><div class="upi-id" data-upi-id>yourname@upi</div><p>Replace this sample UPI ID and QR with your real payment details before accepting payment.</p><a class="payment-link" data-upi-link href="#" hidden>Open your UPI app ↗</a></div></div></div>
-          <button class="button button--gold button--full" type="submit">Continue in WhatsApp <span aria-hidden="true">↗</span></button>
-          <p class="checkout-note">Submitting opens a pre-filled WhatsApp message. Send it there to confirm your order. No payment is collected by this website.</p><p class="order-status" data-order-status aria-live="polite"></p>
+          <div class="form-grid form-grid--two">
+            <div class="form-field"><label for="customer-name">Full name</label><input id="customer-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
+            <div class="form-field"><label for="customer-phone">Mobile number</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="16" placeholder="10-digit mobile number" title="Enter a number with 10 to 15 digits"></div>
+          </div>
+          <div class="form-field form-spaced"><label for="customer-address">Delivery address</label><textarea id="customer-address" name="address" autocomplete="street-address" required maxlength="400" placeholder="House or flat, street, area, city, state, PIN code"></textarea></div>
+          <div class="form-field form-spaced"><label for="customer-notes">Optional note</label><textarea id="customer-notes" name="notes" maxlength="300" placeholder="Any question or detail you want to include"></textarea></div>
+          <button class="button button--gold button--full" type="submit">Prepare WhatsApp enquiry <span aria-hidden="true">↗</span></button>
+          <p class="checkout-note">No payment is taken on this website. Opening WhatsApp does not confirm an order. Your cart stays saved until you remove its items.</p>
+          <p class="order-status" data-order-status aria-live="polite"></p>
         </form>
       </div>
-      <aside class="summary-card"><p class="eyebrow">Your selection</p><h2>Order summary</h2><div class="checkout-items" data-checkout-items></div><div class="summary-line"><span>Items</span><strong data-checkout-total>₹0</strong></div><div class="summary-line"><span>Shipping</span><span>Confirmed in WhatsApp</span></div><div class="summary-line summary-total"><span>Estimated total</span><span data-checkout-total>₹0</span></div><p class="summary-small">The final amount includes delivery only after you confirm it with Agni Lighters.</p></aside>
+      <aside class="summary-card"><p class="eyebrow">Your selection</p><h2>Products to ask about</h2><div class="checkout-items" data-checkout-items></div><p class="summary-small">Every product is Price on Request. Agni Lighters will confirm availability, price, and delivery details in WhatsApp.</p></aside>
     </section>
   </main>
   <footer class="site-footer" data-site-footer></footer>

@@ -1,48 +1,49 @@
-# Agni Lighters — Project Brief
+# Agni Lighters — Current Project Brief
 
-## Products and customers
-- Products: Lighters
-- Target customers: Collectors, people buying a personal accessory, and gift buyers
+## Business and audience
 
-## Store identity
-- Store name: Agni Lighters
-- Personality: Premium and polished
+- Store: Agni Lighters
+- Products: custom lighter designs
+- Audience: collectors, people seeking a personal accessory, and gift buyers
+- Brand feel: premium and polished, with a playful mix of sculpted characters, colour, and ornament
 
-## Launch range
-- Original planned launch catalog: 16–30 designs
-- Current website draft: 40 sample designs, expanded per the latest instruction to pair all 40 supplied videos; final product names and launch selection still need approval
-- Planned price points: ₹500, ₹800, ₹1,000, and ₹1,200
-- Overall price range: ₹500–₹1,200
+## Catalogue and ordering
 
-## Pages
-- Home
-- Shop
-- Product details
-- Cart
-- Checkout
-- About
-- Contact
+- Original product IDs run from `AG-001` through `AG-040`; `AG-028` is retired from the public catalogue and `AG-041` through `AG-044` are unpublished identification placeholders
+- All products display **Price on Request**
+- No online payment gateway, UPI prompt, payment link, or cash-on-delivery claim
+- Cart supports products and quantities, with no monetary total
+- Order enquiries open a prefilled WhatsApp message; opening the message is not an order confirmation
+- Business WhatsApp: `919082444153`
+- Support email: not provided yet
 
-## Helpful features
-- FAQs
-- Reviews
-- Offers
-- Shipping information
+## Pages and features
+
+- Home, shop, product details, cart, WhatsApp enquiry, about, and contact
+- Product search by name or ID
+- Photos and lazy-loaded video galleries with alternate angles grouped by lighter
+- Responsive mobile navigation and mobile-first catalogue
+- FAQs and a shipping/returns information section
+- Social sharing metadata, canonical links, structured product metadata, favicon, sitemap, and robots file
 
 ## Visual direction
-- Colours: Dark colours and gold
-- Font style: Not specified yet
-- Example websites: Not specified yet
 
-## Media
-- Product videos are available
-- Product photo availability: Not confirmed
-- Website sample listings now use one still frame from each supplied video as the product photo
+- Colours: dark charcoal, black, and gold accents
+- Fonts: Bodoni Moda for display text and Manrope for interface text
+- Product photography and videos: supplied by the owner; no AI substitutes
 
-## Payments and customer contact
-- Initial setup: Payment link and WhatsApp
-- Later setup: UPI and cash on delivery, plus WhatsApp and email
+## Product media status
 
-## Domain
-- A domain is already owned
-- Exact domain address: Not provided yet
+- 40 original videos are present and each has a distinct SHA-256 hash
+- 96 supplied photos contain 58 exact unique images; the other 38 are exact copies
+- Visual review grouped alternate-angle clips under the same lighter
+- Existing product-media associations were corrected; uncertain assets remain unassigned and the original files are preserved
+- Pending records, including `AG-041` through `AG-044`, are not shown in the public catalogue
+- Public catalogue products display **Price on Request**
+- AG-008, AG-023, and AG-025 use corrected design-based labels: Golden Floral Skull, Emerald Skull, and Golden Medallion
+
+## Domain and business policies
+
+- Existing GitHub Pages URL: `https://amberkarharshal93.github.io/agnilighters/`
+- A custom domain is owned, but its exact address has not been provided
+- Shipping, returns, privacy, and terms need owner-approved details before final publication
